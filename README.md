@@ -23,8 +23,13 @@ with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**.
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion_11-0055FF?style=flat-square&logo=framer&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
-<br>
+<br><br>
 
+<a href="https://kyoto-mission.netlify.app"><img src="https://img.shields.io/badge/🚀_Live_Demo-2DD4BF?style=for-the-badge&labelColor=080B14" alt="Live Demo" /></a>
+
+<br><br>
+
+<a href="https://kyoto-mission.netlify.app">Live Demo</a> •
 <a href="#-about-the-project">About</a> •
 <a href="#-features">Features</a> •
 <a href="#-how-the-plan-works">How It Works</a> •

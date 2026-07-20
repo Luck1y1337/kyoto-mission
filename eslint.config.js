@@ -37,4 +37,11 @@ export default [
       ],
     },
   },
+  {
+    // Node-run build scripts (OG image generation, etc.)
+    files: ["scripts/**/*.{js,mjs}"],
+    languageOptions: {
+      globals: { ...globals.node },
+    },
+  },
 ];

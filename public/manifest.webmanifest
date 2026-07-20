@@ -1,0 +1,19 @@
+{
+  "name": "Mission: Kyoto University",
+  "short_name": "Kyoto Mission",
+  "description": "A three-year roadmap from Fergana to Kyoto University — Informatics & Mathematical Science.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080B14",
+  "theme_color": "#080B14",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    }
+  ]
+}
